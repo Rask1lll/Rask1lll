@@ -1,18 +1,40 @@
-<h1 align="center">Salem I'm Rassul</h1>
-<h3 align="center">Front end developer, alumni of Alem School</h3>
+<a href="https://rask1lll.github.io/portfolio/"><img src="assets/banner.svg" alt="Rassul Satpekov — Front-End developer and UI/UX designer" width="100%"/></a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rask1lll&label=Profile%20views&color=0e75b6&style=flat" alt="rask1lll" /> </p>
+### Сейчас
 
+<p>
+— Front-End и UI/UX в AIDAN: дизайн-система, лендинги, 3D-вьюер<br/>
+— React, TypeScript, Next.js, Three.js, Figma<br/>
+— Открыт к предложениям: <a href="mailto:satpekovrasul@gmail.com">satpekovrasul@gmail.com</a>
+</p>
 
-- 👨‍💻 My projects are available at [https://rask1lll.github.io/portfolio](https://rask1lll.github.io/portfolio)
+### Проекты
 
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://rask1lll.github.io/portfolio/"><img src="assets/aidan.jpg" alt="AIDAN"/></a><br/>
+      <b>AIDAN</b><br/>Лендинги продуктов платформы: от макета в Figma до адаптивной вёрстки.<br/><sub>Next.js · TypeScript · Framer Motion</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://rask1lll.github.io/portfolio/"><img src="assets/masterplan.jpg" alt="Masterplan"/></a><br/>
+      <b>Masterplan</b><br/>Интерфейс платформы с 3D и картой.<br/><sub>React · Three.js · Zustand</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Rask1lll/kokzhiek-next"><img src="assets/kokzhiek.jpg" alt="Kokzhiek"/></a><br/>
+      <b>Kokzhiek</b><br/>Образовательная платформа: редактор глав, офлайн-режим, квизы.<br/><sub>Next.js · Zustand · next-intl</sub>
+    </td>
+  </tr>
+</table>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white)
-<br/>
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rask1lll&layout=compact)
+### Стек
 
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs,vite,figma,git,py&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Three.js, Vite, Figma, Git, Python"/>
 
+### Статистика
 
----
-[![](https://visitcount.itsvg.in/api?id=Rask1lll&icon=0&color=0)](https://visitcount.itsvg.in)
+<p><img src="https://github-readme-stats.vercel.app/api?username=Rask1lll&show_icons=true&bg_color=4329c7&title_color=b5dc3f&text_color=ffffff&icon_color=b5dc3f&hide_border=true&border_radius=12" height="150" alt="GitHub stats"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rask1lll&layout=compact&bg_color=4329c7&title_color=b5dc3f&text_color=ffffff&hide_border=true&border_radius=12" height="150" alt="Top languages"/></p>
+
+### Контакты
+
+[Портфолио](https://rask1lll.github.io/portfolio/) · [Telegram](https://t.me/Rask1lll) · [LinkedIn](https://www.linkedin.com/in/%D1%80%D0%B0%D1%81%D1%83%D0%BB-%D1%81%D0%B0%D1%82%D0%BF%D0%B5%D0%BA%D0%BE%D0%B2-b45a73304/) · [Email](mailto:satpekovrasul@gmail.com)
