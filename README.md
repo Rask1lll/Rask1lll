@@ -33,7 +33,7 @@
 
 ### Статистика
 
-<p><img src="https://github-readme-stats.vercel.app/api?username=Rask1lll&show_icons=true&bg_color=4329c7&title_color=b5dc3f&text_color=ffffff&icon_color=b5dc3f&hide_border=true&border_radius=12" height="150" alt="GitHub stats"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rask1lll&layout=compact&bg_color=4329c7&title_color=b5dc3f&text_color=ffffff&hide_border=true&border_radius=12" height="150" alt="Top languages"/></p>
+<img src="assets/stats.svg" alt="Статистика GitHub: вклад за год, репозитории и языки" width="100%"/>
 
 ### Контакты
 
